@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bloxfruits",
+  "version": "${version}",
+  "name": "Blox Fruits",
+  "description": "Blox Fruits meyveleri: Kitsune ve Dragon. Meyveyi ye, gucunu kazan, kendi ozel efektleriyle savas.",
+  "authors": ["Claude"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.bloxfruits.BloxFruitsMod"],
+    "client": ["com.bloxfruits.client.BloxFruitsClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": ">=1.20.1 <1.20.5",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

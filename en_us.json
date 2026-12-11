@@ -1,0 +1,17 @@
+{
+  "item.bloxfruits.kitsune_fruit": "Kitsune Fruit",
+  "item.bloxfruits.dragon_fruit": "Dragon Fruit",
+  "itemGroup.bloxfruits": "Blox Fruits",
+  "fruit.bloxfruits.kitsune": "Kitsune",
+  "fruit.bloxfruits.dragon": "Dragon",
+  "form.bloxfruits.transformed": "Transformed",
+  "key.categories.bloxfruits": "Blox Fruits",
+  "key.bloxfruits.skill_1": "Skill 1 (Z)",
+  "key.bloxfruits.skill_2": "Skill 2 (X)",
+  "key.bloxfruits.skill_3": "Skill 3 (C)",
+  "key.bloxfruits.skill_4": "Transform (V)",
+  "key.bloxfruits.skill_5": "Skill 5 (R)",
+  "message.bloxfruits.already": "You already ate a fruit!",
+  "message.bloxfruits.ate_kitsune": "You ate the Kitsune Fruit!",
+  "message.bloxfruits.ate_dragon": "You ate the Dragon Fruit!"
+}

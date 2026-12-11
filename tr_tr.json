@@ -1,0 +1,17 @@
+{
+  "item.bloxfruits.kitsune_fruit": "Kitsune Meyvesi",
+  "item.bloxfruits.dragon_fruit": "Ejderha Meyvesi",
+  "itemGroup.bloxfruits": "Blox Fruits",
+  "fruit.bloxfruits.kitsune": "Kitsune",
+  "fruit.bloxfruits.dragon": "Ejderha",
+  "form.bloxfruits.transformed": "Dönüşmüş",
+  "key.categories.bloxfruits": "Blox Fruits",
+  "key.bloxfruits.skill_1": "Skill 1 (Z)",
+  "key.bloxfruits.skill_2": "Skill 2 (X)",
+  "key.bloxfruits.skill_3": "Skill 3 (C)",
+  "key.bloxfruits.skill_4": "Dönüşüm (V)",
+  "key.bloxfruits.skill_5": "Skill 5 (R)",
+  "message.bloxfruits.already": "Zaten bir meyve yedin!",
+  "message.bloxfruits.ate_kitsune": "Kitsune Meyvesini yedin!",
+  "message.bloxfruits.ate_dragon": "Ejderha Meyvesini yedin!"
+}
